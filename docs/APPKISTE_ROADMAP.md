@@ -249,3 +249,9 @@ Auftrag. Bei kritischen Sicherheits- oder Datenfehlern behebe die
 Ursache vor Fortsetzung des betroffenen Pakets. Melde tatsächliche
 Testergebnisse und konkrete Blocker. Schließe mit Freigabebericht.
 ```
+
+## Visuelle Referenz für AK-04
+
+![Gewählter AppKiste-Anmeldeentwurf](assets/appkiste-login-reference.jpg)
+
+Den Entwurf mit dunkelblauer linker Fläche, zwei Kachelspalten und hellem Formular rechts als visuelle Referenz verwenden. Responsivität, Barrierefreiheit und Fehlerzustände zusätzlich gemäß UI-Standard umsetzen.
