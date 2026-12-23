@@ -255,3 +255,29 @@ Testergebnisse und konkrete Blocker. Schließe mit Freigabebericht.
 ![Gewählter AppKiste-Anmeldeentwurf](assets/appkiste-login-reference.jpg)
 
 Den Entwurf mit dunkelblauer linker Fläche, zwei Kachelspalten und hellem Formular rechts als visuelle Referenz verwenden. Responsivität, Barrierefreiheit und Fehlerzustände zusätzlich gemäß UI-Standard umsetzen.
+
+
+## Getrennte Entwicklung und spätere Übergabe
+
+BelegKiste wird bis zum vereinbarten Übergabepunkt im bisherigen Entwicklungsumfeld weiterentwickelt. AppKiste entsteht bereits im getrennten Entwicklungsbereich als eigenes Repository. Eine dort vorhandene BelegKiste-Kopie ist eine Momentaufnahme und wird bis zur Übergabe nicht parallel weiterentwickelt.
+
+### Übergabepunkt
+
+Die Übergabe vorbereiten, bevor weitere Arbeiten an systemweiter Anmeldung, zentraler Benutzerverwaltung oder Modulregistrierung in BelegKiste beginnen. Laufende Prüfungen, Sicherheitskorrekturen und Datenintegritätsarbeiten abschließen. Den tatsächlichen Stand der Aufgaben und offene Änderungen prüfen. Die Fachentwicklung kann bis zu diesem Punkt weitergehen.
+
+### Übergabe in den getrennten Entwicklungsbereich
+
+1. Einen eindeutigen Quellstand festhalten und lokale, noch nicht eingecheckte Änderungen erfassen. Die Übergabe mit dem Verantwortlichen abstimmen.
+2. Quellcode, Dokumentation und benötigte versionierte Dateien in eine getrennte Arbeitskopie übernehmen. Keine Zugangsdaten, personenbezogenen Daten, produktiven Datenbanken, Sicherungen oder privaten Protokolle übertragen. Beispielkonfigurationen mit Platzhaltern verwenden.
+3. Die vorhandene Momentaufnahme mit dem aktuellen Stand vergleichen. Keine zwischenzeitlichen Änderungen ungeprüft überschreiben. Herkunft, Commit und übernommene lokale Änderungen dokumentieren.
+4. Abhängigkeiten installieren und Build sowie relevante BelegKiste-Tests mit synthetischen Testdaten ausführen. Abweichungen und fehlende Prüfungen festhalten.
+5. AppKiste und BelegKiste in einer isolierten lokalen Integrationsumgebung starten. Konfigurierbare Ports und Proxy verwenden. Anmeldung, App-Wechsel, Rechte, Mandantentrennung und eigenständigen Betrieb prüfen.
+6. Erst nach erfolgreicher Integrations- und Rückfallprobe den neuen Entwicklungsbereich als maßgeblichen Ort für die gemeinsame Integration festlegen. Den bisherigen Stand bis zur bestätigten Übergabe erhalten.
+
+### Umfang der AppKiste-Roadmap
+
+Die Portierung oder fachliche Weiterentwicklung anderer Anwendungen bleibt in deren eigenen Projekten. Weitere Apps nutzen den allgemeinen Integrationsvertrag. Für den ersten gemeinsamen Test genügt BelegKiste. Produktivdaten und produktive Umschaltungen sind von lokalen Tests ausgeschlossen.
+
+### Ergänzende Abnahme
+
+Die lokale Integrationsumgebung muss einen reproduzierbaren Start beider Anwendungen und getrennte Testdaten ermöglichen. Eine veraltete Kopie darf nicht als aktueller Übergabestand gelten. Bei fehlenden Zugriffsrechten oder unvollständiger Übergabe bleibt die bisherige Entwicklung maßgeblich.
