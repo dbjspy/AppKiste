@@ -50,3 +50,9 @@ Start-, Build-, Test- und Wiederherstellungsbefehle werden mit der Implementieru
 ## Dokumentation
 
 - [Integrationsroadmap und Ausführungsprompts](docs/APPKISTE_ROADMAP.md)
+
+## Verbindliche UI-Referenz
+
+![AppKiste Anmeldeseite mit zwei Kachelspalten](docs/assets/appkiste-login-reference.jpg)
+
+Das Bild ist die visuelle Referenz für AK-04. Responsive Verhalten, Fokus und Zustände folgen dem gemeinsamen UI-Standard.
